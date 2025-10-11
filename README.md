@@ -3,7 +3,8 @@
 
 - 🌱 I’m currently learning **C++**, **Python** and **Java**
 - 🔭 I've worked on [The Son of Pong](https://github.com/SteMarco07/Versioni-The-son-of-PONG)
-- 🔭 I've worked on [H3lios Project](https://github.com/MRcodino07/HELIOS_SensoriArduinoUno)
+- 🔭 I've worked on [H3lios Project](https://github.com/MRcodino07/HELIOS_SensoriArduinoUno), [site](https://www.heliosproject.it/)
+- 🔭 I've worked on [Todo-List](https://github.com/Simone-Rossi-GB/Todo-List)
 
 <h2 align = center>Github Stats</h2>
 <div align = center><img src = "https://github-readme-stats.vercel.app/api?username=stemarco07&show_icons=true&count_private=true&hide_border=true" width= 50%></div>
