@@ -23,6 +23,7 @@ Sono un appassionato di tecnologia e uno studente di programmazione dall'Italia.
 | **The Son of Pong** | Una rielaborazione del classico gioco Pong con funzionalità aggiuntive. | [Repository](https://github.com/SteMarco07/Versioni-The-son-of-PONG) |
 | **H3lios Project** | Progetto IoT per il monitoraggio ambientale, completo di sensori Arduino e piattaforma web. | [Repository](https://github.com/MRcodino07/HELIOS_SensoriArduinoUno) \| [Sito Web](https://www.heliosproject.it/) |
 | **Todo-List** | Un'applicazione semplice ed efficace per la gestione delle attività quotidiane. | [Repository](https://github.com/Simone-Rossi-GB/Todo-List) |
+| **Biscord** | Un progetto basato sulla realizzazione di una chat di gruppo con l'integrazione dell'AI. | [Repository](https://github.com/PaoloRobolini/Chat-di-Gruppo) |
 
 <br>
 <br>
